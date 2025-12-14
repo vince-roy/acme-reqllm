@@ -1,0 +1,73 @@
+{
+  "models": [
+    {
+      "attachment": false,
+      "cost": {
+        "input": 0.57,
+        "output": 2.29
+      },
+      "id": "Ling-1T",
+      "knowledge": "2024-06",
+      "last_updated": "2025-10",
+      "limit": {
+        "context": 128000,
+        "output": 32000
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Ling-1T",
+      "open_weights": true,
+      "provider": "bailing",
+      "provider_model_id": "Ling-1T",
+      "reasoning": false,
+      "release_date": "2025-10",
+      "temperature": true,
+      "tool_call": true
+    },
+    {
+      "attachment": false,
+      "cost": {
+        "input": 0.57,
+        "output": 2.29
+      },
+      "id": "Ring-1T",
+      "knowledge": "2024-06",
+      "last_updated": "2025-10",
+      "limit": {
+        "context": 128000,
+        "output": 32000
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Ring-1T",
+      "open_weights": true,
+      "provider": "bailing",
+      "provider_model_id": "Ring-1T",
+      "reasoning": true,
+      "release_date": "2025-10",
+      "temperature": true,
+      "tool_call": false
+    }
+  ],
+  "provider": {
+    "base_url": null,
+    "doc": "AI model provider",
+    "env": [
+      "BAILING_API_TOKEN"
+    ],
+    "id": "bailing",
+    "name": "Bailing"
+  }
+}

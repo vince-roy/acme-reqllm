@@ -1,0 +1,330 @@
+{
+  "models": [
+    {
+      "attachment": false,
+      "id": "cogito-2.1:671b-cloud",
+      "last_updated": "2025-11-19",
+      "limit": {
+        "context": 160000,
+        "output": 8192
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Cogito 2.1 671B",
+      "open_weights": true,
+      "provider": "ollama_cloud",
+      "provider_model_id": "cogito-2.1:671b-cloud",
+      "reasoning": false,
+      "release_date": "2025-11-19",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    {
+      "attachment": false,
+      "id": "deepseek-v3.1:671b-cloud",
+      "last_updated": "2025-08-21",
+      "limit": {
+        "context": 160000,
+        "output": 8192
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "DeepSeek-V3.1 671B",
+      "open_weights": true,
+      "provider": "ollama_cloud",
+      "provider_model_id": "deepseek-v3.1:671b-cloud",
+      "reasoning": true,
+      "release_date": "2025-08-21",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    {
+      "attachment": true,
+      "id": "gemini-3-pro-preview:latest",
+      "last_updated": "2025-11-18",
+      "limit": {
+        "context": 1000000,
+        "output": 64000
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "audio",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Gemini 3 Pro Preview",
+      "open_weights": false,
+      "provider": "ollama_cloud",
+      "provider_model_id": "gemini-3-pro-preview:latest",
+      "reasoning": false,
+      "release_date": "2025-11-18",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    {
+      "attachment": false,
+      "id": "glm-4.6:cloud",
+      "last_updated": "2025-09-29",
+      "limit": {
+        "context": 200000,
+        "output": 8192
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GLM-4.6",
+      "open_weights": true,
+      "provider": "ollama_cloud",
+      "provider_model_id": "glm-4.6:cloud",
+      "reasoning": false,
+      "release_date": "2025-09-29",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    {
+      "attachment": false,
+      "id": "gpt-oss:120b-cloud",
+      "last_updated": "2025-08-05",
+      "limit": {
+        "context": 200000,
+        "output": 8192
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GPT-OSS 120B",
+      "open_weights": true,
+      "provider": "ollama_cloud",
+      "provider_model_id": "gpt-oss:120b-cloud",
+      "reasoning": true,
+      "release_date": "2025-08-05",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    {
+      "attachment": false,
+      "id": "gpt-oss:20b-cloud",
+      "last_updated": "2025-08-05",
+      "limit": {
+        "context": 200000,
+        "output": 8192
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GPT-OSS 20B",
+      "open_weights": true,
+      "provider": "ollama_cloud",
+      "provider_model_id": "gpt-oss:20b-cloud",
+      "reasoning": true,
+      "release_date": "2025-08-05",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    {
+      "attachment": false,
+      "id": "kimi-k2-thinking:cloud",
+      "last_updated": "2025-11-06",
+      "limit": {
+        "context": 256000,
+        "output": 8192
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Kimi K2 Thinking",
+      "open_weights": true,
+      "provider": "ollama_cloud",
+      "provider_model_id": "kimi-k2-thinking:cloud",
+      "reasoning": true,
+      "release_date": "2025-11-06",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    {
+      "attachment": false,
+      "id": "kimi-k2:1t-cloud",
+      "last_updated": "2025-09-05",
+      "limit": {
+        "context": 256000,
+        "output": 8192
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Kimi K2",
+      "open_weights": true,
+      "provider": "ollama_cloud",
+      "provider_model_id": "kimi-k2:1t-cloud",
+      "reasoning": false,
+      "release_date": "2025-09-05",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    {
+      "attachment": false,
+      "id": "minimax-m2:cloud",
+      "last_updated": "2025-10-27",
+      "limit": {
+        "context": 200000,
+        "output": 8192
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "MiniMax M2",
+      "open_weights": true,
+      "provider": "ollama_cloud",
+      "provider_model_id": "minimax-m2:cloud",
+      "reasoning": false,
+      "release_date": "2025-10-27",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    {
+      "attachment": false,
+      "id": "qwen3-coder:480b-cloud",
+      "last_updated": "2025-07-22",
+      "limit": {
+        "context": 200000,
+        "output": 8192
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen3 Coder 480B",
+      "open_weights": true,
+      "provider": "ollama_cloud",
+      "provider_model_id": "qwen3-coder:480b-cloud",
+      "reasoning": false,
+      "release_date": "2025-07-22",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    {
+      "attachment": true,
+      "id": "qwen3-vl-235b-cloud",
+      "last_updated": "2025-09-22",
+      "limit": {
+        "context": 200000,
+        "output": 8192
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen3-VL 235B Instruct",
+      "open_weights": true,
+      "provider": "ollama_cloud",
+      "provider_model_id": "qwen3-vl-235b-cloud",
+      "reasoning": false,
+      "release_date": "2025-09-22",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    {
+      "attachment": true,
+      "id": "qwen3-vl-235b-instruct-cloud",
+      "last_updated": "2025-09-22",
+      "limit": {
+        "context": 200000,
+        "output": 8192
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen3-VL 235B Instruct",
+      "open_weights": true,
+      "provider": "ollama_cloud",
+      "provider_model_id": "qwen3-vl-235b-instruct-cloud",
+      "reasoning": false,
+      "release_date": "2025-09-22",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    }
+  ],
+  "provider": {
+    "base_url": null,
+    "doc": "AI model provider",
+    "env": [
+      "OLLAMA_API_KEY"
+    ],
+    "id": "ollama_cloud",
+    "name": "Ollama Cloud"
+  }
+}

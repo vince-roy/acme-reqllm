@@ -1,0 +1,453 @@
+{
+  "models": [
+    {
+      "attachment": true,
+      "cost": {
+        "cache_read": 0.03,
+        "cache_write": 0.3,
+        "input": 0.25,
+        "output": 1.25
+      },
+      "id": "anthropic--claude-3-haiku",
+      "knowledge": "2023-08-31",
+      "last_updated": "2024-03-13",
+      "limit": {
+        "context": 200000,
+        "output": 4096
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "anthropic--claude-3-haiku",
+      "open_weights": false,
+      "provider": "sap_ai_core",
+      "provider_model_id": "anthropic--claude-3-haiku",
+      "reasoning": false,
+      "release_date": "2024-03-13",
+      "temperature": true,
+      "tool_call": true
+    },
+    {
+      "attachment": true,
+      "cost": {
+        "input": 15,
+        "output": 75
+      },
+      "id": "anthropic--claude-3-opus",
+      "knowledge": "2023-08-31",
+      "last_updated": "2024-02-29",
+      "limit": {
+        "context": 200000,
+        "output": 4096
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "anthropic--claude-3-opus",
+      "open_weights": false,
+      "provider": "sap_ai_core",
+      "provider_model_id": "anthropic--claude-3-opus",
+      "reasoning": false,
+      "release_date": "2024-02-29",
+      "temperature": true,
+      "tool_call": true
+    },
+    {
+      "attachment": true,
+      "cost": {
+        "input": 3,
+        "output": 15
+      },
+      "id": "anthropic--claude-3-sonnet",
+      "knowledge": "2023-08-31",
+      "last_updated": "2024-03-04",
+      "limit": {
+        "context": 200000,
+        "output": 4096
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "anthropic--claude-3-sonnet",
+      "open_weights": false,
+      "provider": "sap_ai_core",
+      "provider_model_id": "anthropic--claude-3-sonnet",
+      "reasoning": false,
+      "release_date": "2024-03-04",
+      "temperature": true,
+      "tool_call": true
+    },
+    {
+      "attachment": true,
+      "cost": {
+        "cache_read": 0.3,
+        "cache_write": 3.75,
+        "input": 3,
+        "output": 15
+      },
+      "id": "anthropic--claude-3.5-sonnet",
+      "knowledge": "2024-04-30",
+      "last_updated": "2024-10-22",
+      "limit": {
+        "context": 200000,
+        "output": 8192
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "anthropic--claude-3.5-sonnet",
+      "open_weights": false,
+      "provider": "sap_ai_core",
+      "provider_model_id": "anthropic--claude-3.5-sonnet",
+      "reasoning": false,
+      "release_date": "2024-10-22",
+      "temperature": true,
+      "tool_call": true
+    },
+    {
+      "attachment": true,
+      "cost": {
+        "cache_read": 0.3,
+        "cache_write": 3.75,
+        "input": 3,
+        "output": 15
+      },
+      "id": "anthropic--claude-3.7-sonnet",
+      "knowledge": "2024-10-31",
+      "last_updated": "2025-02-24",
+      "limit": {
+        "context": 200000,
+        "output": 64000
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "anthropic--claude-3.7-sonnet",
+      "open_weights": false,
+      "provider": "sap_ai_core",
+      "provider_model_id": "anthropic--claude-3.7-sonnet",
+      "reasoning": true,
+      "release_date": "2025-02-24",
+      "temperature": true,
+      "tool_call": true
+    },
+    {
+      "attachment": true,
+      "cost": {
+        "cache_read": 1.5,
+        "cache_write": 18.75,
+        "input": 15,
+        "output": 75
+      },
+      "id": "anthropic--claude-4-opus",
+      "knowledge": "2025-01-31",
+      "last_updated": "2025-05-22",
+      "limit": {
+        "context": 200000,
+        "output": 32000
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "anthropic--claude-4-opus",
+      "open_weights": false,
+      "provider": "sap_ai_core",
+      "provider_model_id": "anthropic--claude-4-opus",
+      "reasoning": true,
+      "release_date": "2025-05-22",
+      "temperature": true,
+      "tool_call": true
+    },
+    {
+      "attachment": true,
+      "cost": {
+        "cache_read": 0.3,
+        "cache_write": 3.75,
+        "input": 3,
+        "output": 15
+      },
+      "id": "anthropic--claude-4-sonnet",
+      "knowledge": "2025-01-31",
+      "last_updated": "2025-05-22",
+      "limit": {
+        "context": 200000,
+        "output": 64000
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "anthropic--claude-4-sonnet",
+      "open_weights": false,
+      "provider": "sap_ai_core",
+      "provider_model_id": "anthropic--claude-4-sonnet",
+      "reasoning": true,
+      "release_date": "2025-05-22",
+      "temperature": true,
+      "tool_call": true
+    },
+    {
+      "attachment": true,
+      "cost": {
+        "cache_read": 0.3,
+        "cache_write": 3.75,
+        "input": 3,
+        "output": 15
+      },
+      "id": "anthropic--claude-4.5-sonnet",
+      "knowledge": "2025-01-31",
+      "last_updated": "2025-09-29",
+      "limit": {
+        "context": 200000,
+        "output": 64000
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "anthropic--claude-4.5-sonnet",
+      "open_weights": false,
+      "provider": "sap_ai_core",
+      "provider_model_id": "anthropic--claude-4.5-sonnet",
+      "reasoning": true,
+      "release_date": "2025-09-29",
+      "temperature": true,
+      "tool_call": true
+    },
+    {
+      "attachment": true,
+      "cost": {
+        "cache_read": 0.075,
+        "input": 0.3,
+        "input_audio": 1,
+        "output": 2.5
+      },
+      "id": "gemini-2.5-flash",
+      "knowledge": "2025-01",
+      "last_updated": "2025-06-05",
+      "limit": {
+        "context": 1048576,
+        "output": 65536
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "audio",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "gemini-2.5-flash",
+      "open_weights": false,
+      "provider": "sap_ai_core",
+      "provider_model_id": "gemini-2.5-flash",
+      "reasoning": true,
+      "release_date": "2025-03-25",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    {
+      "attachment": true,
+      "cost": {
+        "cache_read": 0.31,
+        "input": 1.25,
+        "output": 10
+      },
+      "id": "gemini-2.5-pro",
+      "knowledge": "2025-01",
+      "last_updated": "2025-06-05",
+      "limit": {
+        "context": 1048576,
+        "output": 65536
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "audio",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "gemini-2.5-pro",
+      "open_weights": false,
+      "provider": "sap_ai_core",
+      "provider_model_id": "gemini-2.5-pro",
+      "reasoning": true,
+      "release_date": "2025-03-25",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    {
+      "attachment": true,
+      "cost": {
+        "cache_read": 0.13,
+        "input": 1.25,
+        "output": 10
+      },
+      "id": "gpt-5",
+      "knowledge": "2024-09-30",
+      "last_updated": "2025-08-07",
+      "limit": {
+        "context": 400000,
+        "output": 128000
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "gpt-5",
+      "open_weights": false,
+      "provider": "sap_ai_core",
+      "provider_model_id": "gpt-5",
+      "reasoning": true,
+      "release_date": "2025-08-07",
+      "structured_output": true,
+      "temperature": false,
+      "tool_call": true
+    },
+    {
+      "attachment": true,
+      "cost": {
+        "cache_read": 0.03,
+        "input": 0.25,
+        "output": 2
+      },
+      "id": "gpt-5-mini",
+      "knowledge": "2024-05-30",
+      "last_updated": "2025-08-07",
+      "limit": {
+        "context": 400000,
+        "output": 128000
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "gpt-5-mini",
+      "open_weights": false,
+      "provider": "sap_ai_core",
+      "provider_model_id": "gpt-5-mini",
+      "reasoning": true,
+      "release_date": "2025-08-07",
+      "structured_output": true,
+      "temperature": false,
+      "tool_call": true
+    },
+    {
+      "attachment": true,
+      "cost": {
+        "cache_read": 0.01,
+        "input": 0.05,
+        "output": 0.4
+      },
+      "id": "gpt-5-nano",
+      "knowledge": "2024-05-30",
+      "last_updated": "2025-08-07",
+      "limit": {
+        "context": 400000,
+        "output": 128000
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "gpt-5-nano",
+      "open_weights": false,
+      "provider": "sap_ai_core",
+      "provider_model_id": "gpt-5-nano",
+      "reasoning": true,
+      "release_date": "2025-08-07",
+      "structured_output": true,
+      "temperature": false,
+      "tool_call": true
+    }
+  ],
+  "provider": {
+    "base_url": null,
+    "doc": "AI model provider",
+    "env": [
+      "AICORE_SERVICE_KEY"
+    ],
+    "id": "sap_ai_core",
+    "name": "SAP AI Core"
+  }
+}
